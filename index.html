@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dev Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+
+  <!-- cursor glow effect -->
+  <div class="cursor-glow" id="cursorGlow"></div>
+
+  <!-- background -->
+  <div class="grid-bg"></div>
+  <div class="glow-orb"></div>
+
+  <!-- ── NAV ── -->
+  <nav class="nav">
+    <a href="#hero" class="nav-logo">dev<span>.</span></a>
+    <ul class="nav-links">
+      <li><a href="#about"      class="nav-link">About</a></li>
+      <li><a href="#experience" class="nav-link">Experience</a></li>
+      <li><a href="#projects"   class="nav-link">Projects</a></li>
+      <li><a href="#designs"    class="nav-link">Designs</a></li>
+      <li><a href="#contact"    class="nav-link">Contact</a></li>
+    </ul>
+    <div class="nav-right">
+      <button class="theme-btn" id="themeBtn" title="Toggle theme">🌙</button>
+    </div>
+  </nav>
+
+  <!-- ── HERO ── -->
+  <section id="hero">
+    <div class="container">
+      <div class="hero-inner">
+        <div class="hero-badge">Available for opportunities</div>
+        <h1 class="hero-name">
+          Hi, I'm<br>
+          <span class="gradient">Gael García</span>
+        </h1>
+        <p class="hero-role">
+          I'm a <span class="typed" id="typedRole">Software Engineer</span>
+        </p>
+        <p class="hero-desc">
+          I obsess with <strong>details</strong> and optimize for impact.
+          I write <strong>modular, reusable, and clean code</strong> with
+          speed and cost optimization in mind.
+        </p>
+        <div class="hero-cta">
+          <a href="#contact" class="btn-primary">
+            Get in Touch
+            <span class="icon icon-arrow-right icon-14"></span>
+          </a>
+          <a href="#projects" class="btn-outline">View Projects</a>
+        </div>
+        <div class="hero-socials">
+          <a href="https://github.com/GarciaGael27" class="social-icon" title="GitHub">
+            <span class="icon icon-github icon-16"></span>
+          </a>
+          <a href="https://www.linkedin.com/in/gael-eduardo-garc%C3%ADa-pinacho/" class="social-icon" title="LinkedIn">
+            <span class="icon icon-linkedin icon-16"></span>
+          </a>
+          <a href="https://x.com/GarciaGael27" class="social-icon" title="X / Twitter">
+            <span class="icon icon-twitter icon-16"></span>
+          </a>
+          <a href="https://leetcode.com/u/garciagael27/" class="social-icon" title="LeetCode">
+            <span class="icon icon-leetcode icon-16"></span>
+          </a>
+        </div>
+        <div class="hero-scroll">
+          <div class="scroll-line"></div>
+          Scroll to explore
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="section-divider"></div>
+
+  <!-- ── ABOUT ── -->
+  <section id="about">
+    <div class="container">
+      <div class="reveal">
+        <div class="section-label">About</div>
+        <h2 class="section-title">About Me</h2>
+      </div>
+      <div class="about-grid">
+        <div class="about-text reveal reveal-delay-1">
+          <p>
+            I'm a <strong>Full-Stack Web Developer</strong> and Computer Science student at
+            <strong>Universidad de la Sierra Sur (UNSIS)</strong>, based in Miahuatlán de Porfirio Díaz, Oaxaca.
+            I focus on building full-stack web applications using modern architectures, containerization,
+            and efficient database management.
+          </p>
+          <p>
+            I've had hands-on experience delivering real production projects — from implementing
+            secure account recovery flows in <strong>Angular + Spring Boot</strong> to building
+            modular frontend architectures with <strong>Vue 3</strong> and containerizing full
+            environments with <strong>Docker</strong>.
+          </p>
+          <p>
+            Beyond web development, I have a strong interest in <strong>cybersecurity</strong>,
+            game development with Unity and Pygame, and working in Linux environments.
+            I'm passionate about logical problem-solving and building robust systems that optimize real processes.
+          </p>
+          <div class="about-highlight">
+            "Focused on clean, modular code and systems that are built to last — from architecture to deployment."
+          </div>
+        </div>
+        <div class="reveal reveal-delay-2">
+          <div class="skills-title">Tech I work with</div>
+          <div class="skills-grid">
+            <span class="skill-chip">Vue 3</span>
+            <span class="skill-chip">Angular 17</span>
+            <span class="skill-chip">TypeScript</span>
+            <span class="skill-chip">JavaScript</span>
+            <span class="skill-chip">Spring Boot</span>
+            <span class="skill-chip">Django</span>
+            <span class="skill-chip">Python</span>
+            <span class="skill-chip">Java</span>
+            <span class="skill-chip">PostgreSQL</span>
+            <span class="skill-chip">MongoDB</span>
+            <span class="skill-chip">MySQL</span>
+            <span class="skill-chip">Docker</span>
+            <span class="skill-chip">Git / GitHub</span>
+            <span class="skill-chip">Linux</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="section-divider"></div>
+
+  <!-- ── EXPERIENCE ── -->
+  <section id="experience">
+    <div class="container">
+      <div class="reveal">
+        <div class="section-label">Experience</div>
+        <h2 class="section-title">Experience &amp; Education</h2>
+        <p class="section-sub">My academic background and the projects where I had a real role.</p>
+      </div>
+      <div class="exp-list">
+
+        <div class="exp-item reveal reveal-delay-1">
+          <div class="exp-date">Dic 2025</div>
+          <div class="exp-body">
+            <div class="exp-role">Frontend Developer</div>
+            <div class="exp-company">DATA-UNSIS</div>
+            <p class="exp-desc">
+              Developed a modular frontend architecture with reusable components, reducing
+              load time and simplifying long-term maintenance. Containerized the full
+              development and deployment environment to ensure consistency across all stages.
+            </p>
+            <div class="exp-tags">
+              <span class="exp-tag">Vue 3</span>
+              <span class="exp-tag">Spring Boot</span>
+              <span class="exp-tag">PostgreSQL</span>
+              <span class="exp-tag">Docker</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="exp-item reveal reveal-delay-2">
+          <div class="exp-date">Sep 2025</div>
+          <div class="exp-body">
+            <div class="exp-role">Frontend Developer</div>
+            <div class="exp-company">UnsiSmile</div>
+            <p class="exp-desc">
+              Implemented a secure account recovery flow, optimizing the user experience and
+              ensuring credential integrity. Responsible for ongoing corrective maintenance
+              on the interface side.
+            </p>
+            <div class="exp-tags">
+              <span class="exp-tag">Angular 17</span>
+              <span class="exp-tag">Spring Boot</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="exp-item reveal reveal-delay-3">
+          <div class="exp-date">2022<br>Present</div>
+          <div class="exp-body">
+            <div class="exp-role">Licenciatura en Informática</div>
+            <div class="exp-company">Universidad de la Sierra Sur — UNSIS</div>
+            <p class="exp-desc">
+              Studying Computer Science with a focus on full-stack web development, software
+              architecture, databases, and systems. Active participation in real development
+              projects during the degree.
+            </p>
+            <div class="exp-tags">
+              <span class="exp-tag">Miahuatlán, Oaxaca</span>
+              <span class="exp-tag">En curso</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <div class="section-divider"></div>
+
+  <!-- ── PROJECTS ── -->
+  <section id="projects">
+    <div class="container">
+      <div class="reveal">
+        <div class="section-label">Projects</div>
+        <h2 class="section-title">Things I've Built</h2>
+        <p class="section-sub">A selection of projects I'm proud of.</p>
+      </div>
+      <div class="projects-grid">
+
+        <!-- Featured project (full width) -->
+        <div class="project-card featured reveal">
+          <div class="project-body">
+            <div class="project-header">
+              <div class="project-icon">📚</div>
+              <div class="project-links">
+                <a href="https://github.com/GarciaGael27/EdukidsAplication" target="_blank" class="project-link-btn" title="GitHub">
+                  <span class="icon icon-github icon-14"></span>
+                </a>
+              </div>
+            </div>
+            <div class="project-name">EduKids Application</div>
+            <p class="project-desc">
+              Educational Android app for children learning mathematics through interactive lessons
+              and gamified exercises. Built with offline-first architecture — syncs automatically
+              with Firebase when connectivity returns.
+            </p>
+            <div class="project-stack">
+              <span class="project-tag">Kotlin</span>
+              <span class="project-tag">Jetpack Compose</span>
+              <span class="project-tag">Firebase Firestore</span>
+              <span class="project-tag">Room Database</span>
+              <span class="project-tag">MVVM</span>
+              <span class="project-tag">Coroutines / Flow</span>
+            </div>
+          </div>
+          <div class="project-metrics">
+            <div class="metric-row">
+              <div class="metric-label">Architecture</div>
+              <div class="metric-value">MVVM · Offline-first</div>
+            </div>
+            <div class="metric-row">
+              <div class="metric-label">Lessons</div>
+              <div class="metric-value">12 · 4 difficulty levels</div>
+            </div>
+            <div class="metric-row">
+              <div class="metric-label">Auth</div>
+              <div class="metric-value">Local + Firebase</div>
+            </div>
+            <div class="metric-row">
+              <div class="metric-label">UI</div>
+              <div class="metric-value">Material 3 · Dark mode</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card reveal reveal-delay-1">
+          <div class="project-header">
+            <div class="project-icon">🗂️</div>
+            <div class="project-links">
+              <a href="https://github.com/GarciaGael27/organigrama-arangoDB" target="_blank" class="project-link-btn" title="GitHub">
+                <span class="icon icon-github icon-14"></span>
+              </a>
+            </div>
+          </div>
+          <div class="project-name">Organigrama ArangoDB</div>
+          <p class="project-desc">Web system for managing organizational charts — employees, departments, and hierarchies. Uses ArangoDB graph traversals up to 10 levels deep. Fully containerized with Docker.</p>
+          <div class="project-stack">
+            <span class="project-tag">Flask</span>
+            <span class="project-tag">Python</span>
+            <span class="project-tag">ArangoDB</span>
+            <span class="project-tag">Docker</span>
+            <span class="project-tag">TailwindCSS</span>
+          </div>
+        </div>
+
+        <div class="project-card reveal reveal-delay-2">
+          <div class="project-header">
+            <div class="project-icon">🛒</div>
+            <div class="project-links">
+              <a href="https://github.com/GarciaGael27/TiendaAbarrotesBackend" target="_blank" class="project-link-btn" title="GitHub Backend">
+                <span class="icon icon-github icon-14"></span>
+              </a>
+            </div>
+          </div>
+          <div class="project-name">Tienda Abarrotes</div>
+          <p class="project-desc">Full-stack grocery store application with a React + Vite frontend and a Node.js REST API backend. Separated into independent repositories following a decoupled architecture.</p>
+          <div class="project-stack">
+            <span class="project-tag">React</span>
+            <span class="project-tag">Vite</span>
+            <span class="project-tag">Node.js</span>
+            <span class="project-tag">JavaScript</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <div class="section-divider"></div>
+
+  <!-- ── FIGMA DESIGNS ── -->
+  <section id="designs">
+    <div class="container">
+      <div class="reveal">
+        <div class="section-label">Figma</div>
+        <h2 class="section-title">Design Work</h2>
+        <p class="section-sub">UI/UX prototypes and visual systems crafted in Figma.</p>
+      </div>
+      <div class="designs-grid">
+
+        <div class="design-card reveal reveal-delay-1">
+          <div class="design-preview design-preview--1">
+            <div class="design-preview-inner">
+              <img src="assets/images/BibliotecaDigital.png" alt="Dashboard DigitalLibrary preview" class="design-preview-img" />
+            </div>
+            <div class="design-preview-badge">
+              <span class="icon icon-figma icon-12"></span>
+              Figma
+            </div>
+          </div>
+          <div class="design-info">
+            <h3 class="design-name">Dashboard DigitalLibrary</h3>
+            <p class="design-desc">Complete design system for a library of the UNSIS.</p>
+            <div class="design-tags">
+              <span class="design-tag">Design System</span>
+              <span class="design-tag">Components</span>
+              <span class="design-tag">Prototyping</span>
+            </div>
+            <div class="design-actions">
+              <a href="https://www.figma.com/design/oksYZqJn9lwEjyikpBtKxP/Sin-t%C3%ADtulo?node-id=0-1&t=RI15DKVlSflBbS3A-1" target="_blank" class="btn-outline design-cta">
+                Open in Figma
+                <span class="icon icon-external icon-12"></span>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        
+  </section>
+
+  <!-- ── DEMO MODAL ── -->
+  <div class="demo-modal" id="demoModal" aria-hidden="true">
+    <div class="demo-modal-backdrop" id="demoBackdrop"></div>
+    <div class="demo-modal-content" role="dialog" aria-modal="true">
+      <div class="demo-modal-header">
+        <div class="demo-modal-title-wrap">
+          <span class="demo-modal-dot"></span>
+          <span id="demoModalTitle">Project Demo</span>
+        </div>
+        <div class="demo-modal-controls">
+          <a id="demoOpenExternal" href="#" target="_blank" rel="noopener" class="demo-modal-ext" title="Open in new tab">
+            <span class="icon icon-external icon-14"></span>
+          </a>
+          <button class="demo-modal-close" id="demoModalClose" title="Close">
+            <span class="icon icon-close icon-14"></span>
+          </button>
+        </div>
+      </div>
+      <div class="demo-modal-body">
+        <div class="demo-modal-loader" id="demoLoader">
+          <div class="demo-loader-spinner"></div>
+          <span>Loading demo…</span>
+        </div>
+        <iframe id="demoIframe" src="" frameborder="0" allowfullscreen title="Project demo"></iframe>
+      </div>
+    </div>
+  </div>
+
+  <div class="section-divider"></div>
+
+  <!-- ── CONTACT ── -->
+  <section id="contact">
+    <div class="container">
+      <div class="contact-card reveal">
+        <div class="contact-title">
+          Let's work<br><span class="gradient">together.</span>
+        </div>
+        <p class="contact-sub">
+          I'm currently open to new opportunities. Whether you have a project
+          in mind, a role to fill, or just want to say hi — my inbox is open.
+        </p>
+        <div class="contact-actions">
+          <a href="mailto:garciapinachogael@gmail.com" class="btn-primary">
+            Get in Touch
+            <span class="icon icon-arrow-right icon-14"></span>
+          </a>
+          <a href="CV_Gael_García_Pinacho.pdf" class="btn-outline" download>Download Resume</a>
+        </div>
+        <div class="contact-socials">
+          <a href="https://github.com/GarciaGael27" target="_blank" class="social-icon" title="GitHub">
+            <span class="icon icon-github icon-16"></span>
+          </a>
+          <a href="https://www.linkedin.com/in/gael-eduardo-garc%C3%ADa-pinacho/" target="_blank" class="social-icon" title="LinkedIn">
+            <span class="icon icon-linkedin icon-16"></span>
+          </a>
+          <a href="https://x.com/GarciaGael27" target="_blank" class="social-icon" title="X">
+            <span class="icon icon-twitter icon-16"></span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── FOOTER ── -->
+  <footer>
+    <div class="container">
+      Made with <span>coffee</span> and code &nbsp;·&nbsp; <span>Gael García</span> © 2026
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+
+</body>
+</html>
